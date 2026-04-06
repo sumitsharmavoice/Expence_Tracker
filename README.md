@@ -29,7 +29,7 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) to view the application.
+Open [https://expence-tracker-eta-hazel.vercel.app/](https://expence-tracker-eta-hazel.vercel.app/) to view the application.
 
 ## Project Structure
 
